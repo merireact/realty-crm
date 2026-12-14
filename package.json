@@ -1,0 +1,73 @@
+{
+  "name": "realty-crm",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Личная CRM брокера новостроек Еревана",
+  "main": "./out/main/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "preview": "electron-vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "dist": "electron-vite build && electron-builder --dir",
+    "catalog:dev": "npm --prefix catalog-site run dev",
+    "catalog:build": "npm --prefix catalog-site run build",
+    "catalog:preview": "npm --prefix catalog-site run preview"
+  },
+  "build": {
+    "appId": "am.realty.crm",
+    "productName": "REALTY CRM",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "out/**/*",
+      "assets/**/*",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "assets/fonts",
+        "to": "fonts"
+      }
+    ],
+    "mac": {
+      "icon": "assets/icon.png",
+      "category": "public.app-category.business",
+      "target": [
+        "dir"
+      ]
+    }
+  },
+  "dependencies": {
+    "@pdf-lib/fontkit": "^1.1.1",
+    "adm-zip": "^0.6.1",
+    "cheerio": "^1.2.0",
+    "decimal.js": "^10.6.0",
+    "drizzle-orm": "^0.45.4",
+    "lucide-react": "^1.88.0",
+    "pdf-lib": "^1.17.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/adm-zip": "^0.5.8",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "autoprefixer": "^10.7.1",
+    "electron": "^45.6.1",
+    "electron-builder": "^26.18.0",
+    "electron-vite": "^6.0.0",
+    "postcss": "^8.5.34",
+    "tailwindcss": "^3.4.19",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}

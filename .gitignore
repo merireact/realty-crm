@@ -1,0 +1,12 @@
+node_modules
+out
+release
+dist
+catalog-site/dist
+catalog-site/node_modules
+*.log
+.DS_Store
+catalog-site/docs
+catalog-site/public/photos
+
+catalog-site/

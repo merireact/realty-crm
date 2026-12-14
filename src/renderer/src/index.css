@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root,
+[data-theme="pink"] {
+  --bg: #f7f1f3;
+  --sidebar: #f3e6eb;
+  --card: #fffdfd;
+  --ink: #2c2428;
+  --muted: #7d6a70;
+  --line: #eadde2;
+  --accent: #b76e82;
+  --accent-strong: #8f5568;
+  --soft: #f8e8ed;
+  --danger: #a24b5c;
+  --ok: #5f8f72;
+  --warn: #9a7040;
+}
+[data-theme="yellow"] {
+  --bg: #fbf6ea;
+  --sidebar: #f3ead2;
+  --card: #fffdf8;
+  --ink: #2e291f;
+  --muted: #7a705c;
+  --line: #e7dcc0;
+  --accent: #b8923e;
+  --accent-strong: #7d6424;
+  --soft: #f8efd4;
+  --danger: #a24b5c;
+  --ok: #5f8f72;
+  --warn: #9a7040;
+}
+[data-theme="blue"] {
+  --bg: #f3f6fb;
+  --sidebar: #e6eef8;
+  --card: #fbfcfe;
+  --ink: #1e2833;
+  --muted: #647386;
+  --line: #d5e0ee;
+  --accent: #6e8cb5;
+  --accent-strong: #456388;
+  --soft: #e7eef8;
+  --danger: #a24b5c;
+  --ok: #5f8f72;
+  --warn: #9a7040;
+}
+
+html, body, #root { height: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Avenir Next", "Segoe UI", sans-serif;
+}
+button, input, select, textarea { font: inherit; color: inherit; }
+::selection { background: var(--soft); }
